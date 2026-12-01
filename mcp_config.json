@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "soorgla": {
+      "serverUrl": "https://mcp.soorgla.com/mcp",
+      "oauth": {
+        "clientId": "soorgla-mcp"
+      }
+    }
+  }
+}
