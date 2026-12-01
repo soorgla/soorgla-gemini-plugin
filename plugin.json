@@ -1,9 +1,16 @@
 {
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "soorgla-hukuk",
   "displayName": "Soorgla Türk Hukuku",
-  "version": "0.9.0",
+  "version": "1.0.0",
   "description": "Türk hukuku için 47 uzmanlık becerisi: iş, kira, icra, aile ve miras, vergi, gümrük, KVKK, kamu ihale, ceza ve dilekçe taslakları.",
   "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "İşten çıkarıldım, kıdem ve ihbar tazminatımı hesapla",
+    "Tahliye taahhütnamesine dayanarak icra takibi nasıl açılır?",
+    "Vergi ceza ihbarnamesine karşı dava açma süresi ve usulü nedir?"
+  ],
+  "author": "Soorgla",
   "homepage": "https://soorgla.com",
-  "author": "soorgla"
+  "repository": "https://github.com/soorgla/soorgla-gemini-plugin"
 }
